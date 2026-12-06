@@ -1,0 +1,201 @@
+
+/* =================================
+   GLOBAL STYLES
+================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+
+/* =================================
+   MAIN WEBSITE CONTAINER
+================================= */
+
+.website-container {
+  position: relative;
+
+  width: 100%;
+  height: 100vh;
+  height: 100dvh;
+  min-height: 100svh;
+
+  overflow: hidden;
+  background-color: #000;
+}
+
+
+/* =================================
+   FULL SCREEN BACKGROUND IMAGE
+================================= */
+
+.background-image {
+  position: absolute;
+  inset: 0;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center center;
+
+  display: block;
+}
+
+
+/* =================================
+   LAKSHAN YALA TAXI SERVICE LOGO
+================================= */
+
+.website-logo {
+  position: absolute;
+  z-index: 3;
+
+  top: 15px;
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  width: clamp(280px, 42vw, 650px);
+  height: auto;
+  max-height: 155px;
+
+  object-fit: contain;
+}
+
+
+/* =================================
+   SOCIAL MEDIA LINKS BAR
+================================= */
+
+.social-links {
+  position: absolute;
+  z-index: 2;
+
+  top: clamp(600px, 42vh, 600px);
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 35px;
+
+  padding: 23px 45px;
+
+  background: rgba(255, 255, 255, 0.22);
+
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+
+  border: 1px solid rgba(255, 255, 255, 0.45);
+
+  border-radius: 70px;
+}
+
+
+/* =================================
+   SOCIAL MEDIA ICONS
+================================= */
+
+.social-links a {
+  width: 78px;
+  height: 78px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  text-decoration: none;
+
+  transition: transform 0.3s ease;
+}
+
+.social-links a img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+
+  display: block;
+}
+
+
+/* =================================
+   ICON HOVER EFFECT
+================================= */
+
+.social-links a:hover {
+  transform: translateY(-7px) scale(1.12);
+}
+
+
+/* =================================
+   TABLET RESPONSIVE
+================================= */
+
+@media (max-width: 768px) {
+
+  .website-logo {
+    width: 65%;
+    max-height: 125px;
+  }
+
+  .social-links {
+    top: 190px;
+
+    gap: 22px;
+    padding: 18px 30px;
+  }
+
+  .social-links a {
+    width: 58px;
+    height: 58px;
+  }
+
+}
+
+
+/* =================================
+   MOBILE RESPONSIVE
+================================= */
+
+@media (max-width: 480px) {
+
+  .website-logo {
+    top: 15px;
+
+    width: 85%;
+    max-height: 100px;
+  }
+
+  .social-links {
+    top: 135px;
+
+    gap: 12px;
+    padding: 12px 16px;
+
+    border-radius: 50px;
+  }
+
+  .social-links a {
+    width: 42px;
+    height: 42px;
+  }
+
+}
